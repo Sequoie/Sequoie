@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="40" viewBox="0 0 310 40" role="img" aria-labelledby="title">
+  <title id="title">Hi, I’m Sequoie</title>
+  <style>
+    .intro { fill: #272331 }
+    .name { fill: #bc416d }
+    @media (prefers-color-scheme: dark) {
+      .intro { fill: #f4edf4 }
+      .name { fill: #ffabc6 }
+    }
+    .reveal { animation: type 8s steps(15,end) infinite }
+    .caret { animation: travel 8s steps(15,end) infinite, blink 1s step-end infinite }
+    .bloom { transform-origin: 280px 20px; animation: blossom 8s ease-in-out infinite }
+    @keyframes type {
+      0%,100% { width: 0px }
+      24%,92% { width: 240px }
+    }
+    @keyframes travel {
+      0%,100% { transform: translateX(-240px) }
+      24%,92% { transform: translateX(0px) }
+    }
+    @keyframes blink { 50% { opacity: 0 } }
+    @keyframes blossom {
+      0%,20%,97%,100% { opacity: 0; transform: rotate(-30deg) scale(.5) }
+      30%,90% { opacity: 1; transform: rotate(12deg) scale(1) }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal,.caret,.bloom { animation: none }
+      .caret { opacity: 0 }
+    }
+  </style>
+  <defs>
+    <clipPath id="line"><rect class="reveal" width="240" height="40"/></clipPath>
+    <path id="petal" d="M0 1C-7-4-7-13-2-13L0-10.5 2-13C7-13 7-4 0 1Z"/>
+  </defs>
+  <g clip-path="url(#line)" font-family="Menlo,Consolas,monospace" font-weight="bold" font-size="26">
+    <text class="intro" x="0 16 32 48 64 80 96" y="29">Hi, I’m</text>
+    <text class="name" x="128 144 160 176 192 208 224" y="29">Sequoie</text>
+  </g>
+  <rect class="caret" x="242" y="7" width="2" height="26" rx="1" fill="#ef86a7"/>
+  <g class="bloom" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g transform="translate(280 20)" fill="#ffa9c2">
+      <use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(72)"/>
+      <use xlink:href="#petal" transform="rotate(144)"/><use xlink:href="#petal" transform="rotate(216)"/>
+      <use xlink:href="#petal" transform="rotate(288)"/>
+      <circle r="3" fill="#d65480"/><circle r="1.5" fill="#fff1c8"/>
+    </g>
+    <path fill="#ffbed1" d="M297 14Q297 6 305 6Q304 13 297 14M263 27Q258 29 257 23Q263 22 263 27"/>
+  </g>
+</svg>
