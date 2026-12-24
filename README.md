@@ -6,4 +6,4 @@
 
 (I) theorycraft builds and calculate damage in *Genshin Impact* and *Honkai: Star Rail*.
 
-(I'm) studying for China's graduate entrance exam and sharpening my **CS fundamentals**.
+(I'm) studying for China's graduate entrance exam and sharpening my CS fundamentals.
